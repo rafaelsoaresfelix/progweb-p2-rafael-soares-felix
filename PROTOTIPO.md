@@ -31,7 +31,7 @@ Um sistema web para clínicas médicas (**Clínica Ágil**) que permite gerencia
 
 ## Link do Figma
 
-*(em casa: cole aqui o link de compartilhamento com "Anyone with the link · can view")*
+https://www.figma.com/design/L4UCB3o72CibugmB1uvvqa
 
 ## Teste com uma pessoa
 
